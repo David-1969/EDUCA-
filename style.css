@@ -1,0 +1,279 @@
+/* ======== ESTILO GERAL ======== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+  background-color: #111;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  height: 50px;
+}
+
+.menu-top a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 30px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.menu-top a:hover {
+  color: #d1d1d1;
+}
+
+.menu-bottom {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: #000;
+  padding: 8px 0;
+}
+
+.menu-bottom a {
+  color: #fff;
+  text-decoration: none;
+  margin: 5px 20px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.menu-bottom a:hover {
+  color: #d1d1d1;
+}
+
+/* ===== FAIXA PRINCIPAL ===== */
+.intro-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  background-color: #2b2b2b;
+  height: 500px;
+  gap: 15px;
+  padding: 0 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  
+}
+
+/* Lado esquerdo: banner */
+.intro-left {
+  flex: 1.2;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  overflow: hidden;
+}
+
+.banner-img {
+  width: 200%;
+  height: 100%;
+  object-fit: cover;
+  margin-top: 10px;
+}
+
+/* Lado direito: convites */
+.intro-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px;
+}
+
+.card {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  filter: brightness(1.1) blur(1px);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+}
+
+.card:hover .overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.overlay h3 {
+  color: #fff;
+  font-size: 20px;
+  text-align: center;
+  padding: 0 10px;
+  line-height: 1.4;
+}
+
+/* ======== TÍTULOS ======== */
+h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 28px;
+  text-transform: uppercase;
+  color: #111;
+  border-left: 5px solid #000;
+  padding-left: 12px;
+  margin-bottom: 20px;
+}
+
+/* ======== SEÇÕES ======== */
+section {
+  padding: 60px 10%;
+}
+
+/* ======== SOBRE ======== */
+.sobre {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.sobre img {
+  width: 45%;
+  border-radius: 10px;
+}
+
+.sobre .texto {
+  width: 50%;
+  min-width: 300px;
+}
+
+.sobre p {
+  font-size: 18px;
+}
+
+/* ======== CONTEÚDO ======== */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+ul li::before {
+  content: "★ ";
+  color: #000;
+  font-weight: bold;
+}
+
+/* ======== BOTÕES ======== */
+.botoes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.btn {
+  width: 320px;
+  height: 130px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 12px;
+  text-shadow: 2px 2px 5px #000;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  background-size: cover;
+  background-position: center;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.enem { background-image: url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=800&q=60'); }
+.cultura { background-image: url('Z3.jpeg'); }
+.vilws { background-image: url('https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=60'); }
+
+/* ======== CURTA E APRENDA ======== */
+.curta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.curta .texto {
+  width: 50%;
+  min-width: 300px;
+}
+
+.curta img {
+  width: 40%;
+  border-radius: 10px;
+}
+
+/* ======== RODAPÉ ======== */
+footer {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media screen and (max-width: 900px) {
+  .intro-section, .curta {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .intro-left, .intro-right, .curta .texto, .curta img {
+    width: 100%;
+  }
+
+  .banner-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .botoes {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .btn {
+    width: 90%;
+    height: 100px;
+    font-size: 18px;
+  }
+}
